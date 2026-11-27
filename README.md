@@ -1,4 +1,4 @@
-# 🏙️ CleanCity AI — Smart Municipal Civic Issue & Proof-of-Work Verification System
+# 🏙️ CityConnect AI — Smart Municipal Civic Issue & Proof-of-Work Verification System
 
 A full-stack, enterprise-grade municipal infrastructure management and civic reporting platform. CleanCity AI empowers citizens to report neighborhood issues (garbage, drainage, potholes, streetlights) with real-time GPS tracking and enables municipal administrators to dispatch field workers and verify work completion through computer vision (YOLOv8 + SSIM) and GPS sensor proof.
 
